@@ -1,4 +1,4 @@
-import { useState, useEffect, use } from "react";
+import { useState, useEffect, } from "react";
 
 const PageTimer = () => {
     const [seconds, setSeconds] = useState(0);
