@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Book from './Book'
 import './Booklist.css'
-import BookCounter from './bookCounter'
+import BookCounter from './BookCounter'
 
 const Booklist = () => {
     const [books, setBooks] = useState([

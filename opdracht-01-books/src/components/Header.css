@@ -14,13 +14,17 @@
     list-style: none;
 }
 
-.header li {
+.header a {
     color: #fff;
     font-weight: 500;
-    cursor: pointer;
+    text-decoration: none;
     transition: color 0.25s;
 }
 
-.header li:hover {
+.header a:hover {
     color: #909090;
+}
+
+.header a.active {
+    border-bottom: 2px solid #fff;
 }
