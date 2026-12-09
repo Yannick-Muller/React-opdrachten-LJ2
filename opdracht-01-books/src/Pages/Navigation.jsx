@@ -8,7 +8,7 @@ const Navigation = () => {
             <nav className="header">
             <ul>
                 <li><NavLink to='/'>Home</NavLink></li>
-                <li><NavLink to='/'>Conctact</NavLink></li>
+                <li><NavLink to='/'>Contact</NavLink></li>
                 <li><NavLink to='/'>About me</NavLink></li>
             </ul>
             </nav>
